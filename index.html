@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portofolio Web & UI Developer — Yusuf Sewang" />
+  <title>Yusuf Sewang — Web Developer</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ── CURSOR ── -->
+<div class="cursor-dot"></div>
+<div class="cursor-ring"></div>
+
+<!-- ── PRELOADER ── -->
+<div id="preloader">
+  <div class="pre-logo">YS.DEV</div>
+  <div class="pre-bar-wrap"><div class="pre-bar"></div></div>
+</div>
+
+<!-- ── LIGHTBOX ── -->
+<div id="lightbox">
+  <span class="lb-close">&#x2715;</span>
+  <img id="lbImg" src="" alt="foto besar" />
+</div>
+
+<!-- ── NAVBAR (pill style) ── -->
+<nav>
+  <div class="nav-logo">YUSUF.DEV</div>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Portfolio</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- ══════════ HERO ══════════ -->
+<section class="hero" id="home">
+
+  <!-- LEFT -->
+  <div class="hero-left">
+    <!-- Available badge -->
+    <div class="avail-badge">
+      <span class="avail-dot"></span>
+      Available for Projects
+    </div>
+
+    <p class="hero-greeting">Hello, It's Me</p>
+
+    <h1 class="hero-name">YUSUF<br>SEWANG</h1>
+
+    <p class="hero-subtitle">
+      <span id="typed-wrapper"><span id="typed">Web Developer</span></span>
+    </p>
+
+    <p class="hero-bio">
+      Mahasiswa Informatika di Universitas Muhammadiyah Makassar yang passionate tentang
+      teknologi dan pengembangan web. Membangun produk digital yang indah dan fungsional.
+    </p>
+
+
+    <div class="hero-socials">
+      <!-- GitHub -->
+      <a href="https://github.com/YUSUFSEWANG" class="social-icon" title="GitHub" target="_blank" rel="noreferrer">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+        </svg>
+      </a>
+      <!-- whatsapp -->
+      <a href="https://wa.me/6282148170521" class="social-icon" title="WhatsApp" target="_blank" rel="noreferrer">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12.032 0C5.384 0 0 5.384 0 12.032c0 2.115.548 4.19 1.588 6.008L0 24l6.003-1.575A11.98 11.98 0 0 0 12.032 24c6.648 0 12.032-5.384 12.032-12.032 0-6.648-5.384-12.032-12.032-12.032zm0 2.208c5.432 0 9.824 4.392 9.824 9.824 0 5.432-4.392 9.824-9.824 9.824a9.76 9.76 0 0 1-4.967-1.36l-.354-.211-3.567.936.953-3.478-.23-.367a9.778 9.778 0 0 1-1.467-5.228c0-5.432 4.392-9.824 9.824-9.824zm-2.738 5.38c-.3-.008-.61-.01-.91 0-.34 0-.89.113-1.358.58-.466.466-1.78 1.74-1.78 4.246 0 2.507 1.825 4.93 2.08 5.27.255.34 3.55 5.47 8.77 3.68 1.46-.5 2.34-1.82 2.56-2.14.22-.32.44-.86.29-1.36-.15-.5-.88-.85-1.22-.95-.34-.1-.59-.15-.83.25-.24.4-.94 1.17-1.16 1.41-.22.24-.44.27-.82.09-.38-.18-1.6-.59-3.05-1.88-1.13-1-1.9-2.24-2.12-2.62-.22-.38-.02-.59.17-.78.16-.16.37-.44.55-.66.18-.22.24-.38.36-.63.12-.25.06-.48-.03-.66-.09-.18-.83-2-1.14-2.74-.3-.7-.6-.6-.83-.62h-.71c-.24 0-.62.09-.95.42-.33.33-1.27 1.24-1.27 3.02 0 1.78 1.3 3.5 1.48 3.74.18.24 2.56 3.91 6.2 5.48 3.64 1.57 3.64 1.05 4.3.98.66-.07 2.13-.87 2.43-1.71.3-.84.3-1.56.21-1.71-.09-.15-.33-.24-.69-.42-.36-.18-2.13-1.05-2.46-1.17-.33-.12-.57-.18-.81.18-.24.36-1.06 1.35-1.3 1.62-.24.27-.48.3-.84.12-.36-.18-1.52-.56-2.9-1.79-1.07-.96-1.8-2.13-2-2.49-.2-.36-.02-.56.15-.74.15-.16.34-.44.51-.66.17-.22.23-.38.34-.63.11-.25.06-.48-.03-.66-.09-.18-.83-2-1.14-2.74-.3-.7-.6-.6-.83-.62h-.71z"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+
+  <!-- RIGHT — AVATAR -->
+  <div class="hero-right">
+    <div class="avatar-wrapper">
+      <!-- Spinning gradient ring -->
+      <div class="avatar-ring-outer"></div>
+      <div class="avatar-ring-mask"></div>
+      <!-- Glow -->
+      <div class="avatar-glow"></div>
+      <!-- Photo -->
+      <div class="avatar-container">
+        <img src="images/foto2.jpeg" alt="Yusuf Sewang" class="avatar-img" />
+      </div>
+
+      <!-- Floating chips -->
+      <div class="avatar-chip chip-1">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+        React & Next.js
+      </div>
+      <div class="avatar-chip chip-2">
+        <span class="chip-dot"></span>
+        Open to Work
+      </div>
+      <div class="avatar-chip chip-3">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        UI Design
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ══════════ ABOUT ══════════ -->
+<section class="about" id="about">
+  <div class="s-wrap">
+    <div class="about-grid">
+      <!-- LEFT -->
+      <div class="about-left">
+        <h2 class="about-title fi">About<br></h2>
+        <p class="about-text fi fi-d1">
+          Saya adalah seorang mahasiswa Informatika di Universitas Muhammadiyah Makassar
+          yang passion tentang teknologi dan pengembangan web. Dengan dedikasi dan ketekunan,
+          saya terus belajar dan mengembangkan skills di bidang programming dan design.
+        </p>
+        <p class="about-text fi fi-d2">
+          Saya percaya bahwa teknologi dapat mengubah dunia menjadi lebih baik.
+          Oleh karena itu, saya berkomitmen untuk menciptakan solusi yang inovatif
+          dan bermanfaat bagi masyarakat.
+        </p>
+
+        <div class="about-list fi fi-d2">
+          <div class="list-item">
+            <span class="list-icon">✓</span>
+            <span>Frontend Development</span>
+          </div>
+          <div class="list-item">
+            <span class="list-icon">✓</span>
+            <span>Backend Development</span>
+          </div>
+          <div class="list-item">
+            <span class="list-icon">✓</span>
+            <span>UI / Web Design</span>
+          </div>
+          <div class="list-item">
+            <span class="list-icon">✓</span>
+            <span>Problem Solving</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT -->
+      <div class="about-right">
+        <div class="about-card fi fi-d1">
+          <div class="card-icon">🎓</div>
+          <div class="card-info">
+            <div class="card-title">Pendidikan</div>
+            <div class="card-text">Mahasiswa Informatika<br>Universitas Muhammadiyah Makassar</div>
+          </div>
+        </div>
+        <div class="about-card fi fi-d2">
+          <div class="card-icon">💻</div>
+          <div class="card-info">
+            <div class="card-title">Expertise</div>
+            <div class="card-text">Web & Mobile Development<br>Design & UI</div>
+          </div>
+        </div>
+        <div class="about-card fi fi-d3">
+          <div class="card-icon">🚀</div>
+          <div class="card-info">
+            <div class="card-title">Mission</div>
+            <div class="card-text">Menciptakan solusi digital<br>yang bermakna dan inovatif</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ SKILLS ══════════ -->
+<div class="skills-bg" id="skills">
+  <div class="s-wrap">
+    <div class="s-label fi">Keahlian</div>
+    <div class="s-title fi fi-d1">Stack yang saya kuasai</div>
+
+    <div class="skills-grid fi fi-d2 skills-trigger">
+      <div class="skill-item">
+        <div class="sk-ico">⚛️</div>
+        <div class="sk-name">React / Next.js</div>
+        <div class="sk-lvl">Expert</div>
+        <div class="sk-bar"><div class="sk-fill" data-w="95"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="sk-ico">🎨</div>
+        <div class="sk-name">Figma / UI</div>
+        <div class="sk-lvl">Advanced</div>
+        <div class="sk-bar"><div class="sk-fill" data-w="85"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="sk-ico">💛</div>
+        <div class="sk-name">JavaScript / TS</div>
+        <div class="sk-lvl">Expert</div>
+        <div class="sk-bar"><div class="sk-fill" data-w="92"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="sk-ico">🟢</div>
+        <div class="sk-name">Node.js / API</div>
+        <div class="sk-lvl">Intermediate</div>
+        <div class="sk-bar"><div class="sk-fill" data-w="78"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="sk-ico">🧩</div>
+        <div class="sk-name">Tailwind / CSS</div>
+        <div class="sk-lvl">Expert</div>
+        <div class="sk-bar"><div class="sk-fill" data-w="97"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="sk-ico">🐍</div>
+        <div class="sk-name">Python / Django</div>
+        <div class="sk-lvl">Intermediate</div>
+        <div class="sk-bar"><div class="sk-fill" data-w="74"></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ PROJECTS ══════════ -->
+<section id="projects">
+  <div class="s-wrap">
+    <div class="s-label fi">Portfolio</div>
+    <div class="s-title fi fi-d1">Proyek Pilihan</div>
+
+    <div class="proj-grid">
+
+      <div class="proj-card fi fi-d1">
+        <div class="proj-img">
+          <div class="proj-fake-bg pb-beach">🏖️</div>
+          <div class="proj-img-overlay"></div>
+        </div>
+        <div class="proj-body">
+          <div class="proj-tags">
+            <span class="ptag">Web Design</span>
+            <span class="ptag">Tourism</span>
+          </div>
+          <div class="proj-title">Pantai Mangindara</div>
+          <div class="proj-desc">Website wisata pantai dengan informasi lengkap, galeri foto, dan sistem pemesanan yang user-friendly.</div>
+          <a href="https://pantaimangindara.lovable.app/" class="proj-link" target="_blank">Lihat proyek →</a>
+        </div>
+      </div>
+
+      <div class="proj-card fi fi-d2">
+        <div class="proj-img">
+          <div class="proj-fake-bg pb-food">🍜</div>
+          <div class="proj-img-overlay"></div>
+        </div>
+        <div class="proj-body">
+          <div class="proj-tags">
+            <span class="ptag">Food & Beverage</span>
+            <span class="ptag">Business</span>
+          </div>
+          <div class="proj-title">MixUe Gowa</div>
+          <div class="proj-desc">Platform online restoran Mixue dengan menu, order system, dan fitur delivery tracking yang responsif.</div>
+          <a href="https://mixue-gowa.lovable.app" class="proj-link" target="_blank">Lihat proyek →</a>
+        </div>
+      </div>
+
+      <div class="proj-card fi fi-d3">
+        <div class="proj-img">
+          <div class="proj-fake-bg pb-trade">💼</div>
+          <div class="proj-img-overlay"></div>
+        </div>
+        <div class="proj-body">
+          <div class="proj-tags">
+            <span class="ptag">E-Commerce</span>
+            <span class="ptag">Trading</span>
+          </div>
+          <div class="proj-title">Delta Takalar</div>
+          <div class="proj-desc">Platform perdagangan dan marketplace untuk usaha lokal Takalar dengan inventory dan payment gateway.</div>
+          <a href="https://deltatakalar.lovable.app" class="proj-link" target="_blank">Lihat proyek →</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ CONTACT ══════════ -->
+<div class="contact-bg" id="contact">
+  <div class="contact-photo-bg" style="background-image: url('images/foto2.jpg')"></div>
+  <div class="contact-inner">
+    <div class="s-label fi" style="display:inline-block">Kontak</div>
+    <h2 class="contact-title fi fi-d1">Ada Proyek?<br>Mari Ngobrol.</h2>
+    <p class="contact-sub fi fi-d2">
+      Terbuka untuk kolaborasi, freelance, maupun pekerjaan tetap.<br>
+      Biasanya saya balas dalam 24 jam.
+    </p>
+    <div class="contact-btns fi fi-d3">
+      <a href="https://wa.me/6282148170521" class="btn-outline" target="_blank" rel="noreferrer">📱 WhatsApp</a>
+      <a href="https://github.com/YUSUFSEWANG" class="btn-outline" target="_blank" rel="noreferrer">GitHub</a>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ FOOTER ══════════ -->
+<footer>
+  <p>© 2026 · Yusuf Sewang · Web Developer</p>
+  <div class="foot-links">
+    <a href="https://github.com/YUSUFSEWANG" target="_blank" rel="noreferrer">GitHub</a>
+    <a href="https://wa.me/6282148170521" target="_blank" rel="noreferrer">WhatsApp</a>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
