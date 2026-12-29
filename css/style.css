@@ -213,13 +213,13 @@ nav.scrolled {
   filter: drop-shadow(0 6px 16px rgba(124,58,237,.35));
 }
 .bot-cyan {
-  top: 6%; right: 4%;
-  width: clamp(108px, 11vw, 148px);
+  top: 0; right: -1.25rem;
+  width: clamp(198px, 22vw, 296px);
   color: var(--accent2);
 }
 .bot-pink {
-  grid-column: 2 / 3; top: calc(50% + 196px); right: 1%;
-  width: clamp(76px, 7vw, 96px);
+  grid-column: 2 / 3; top: calc(50% + 110px); right: max(-2vw, 50% - 345px);
+  width: clamp(174px, 18vw, 224px);
   color: var(--accent3); scale: -1 1;
   --bot-delay: -2.1s;
 }
@@ -228,12 +228,15 @@ nav.scrolled {
   transform-origin: 60px 46px;
   animation: bot-blink 3.8s var(--bot-delay, 0s) infinite;
 }
-.bot-wave { transform-origin: 89px 83px; transform: rotate(52deg); }
+.bot-wave {
+  transform-origin: 106px 85px;
+  animation: bot-wave .7s ease-in-out var(--bot-delay, 0s) infinite alternate;
+}
 .bot-thrust { transform-origin: 60px 110px; }
 
 @media (prefers-reduced-motion: no-preference) {
   .hero-bot { animation: bot-float 4.6s ease-in-out var(--bot-delay, 0s) infinite; }
-  .bot-wave { animation: bot-wave 5s ease-in-out var(--bot-delay, 0s) infinite; }
+  .bot-wave { animation-duration: .5s; }
   .bot-thrust { animation: bot-thrust .45s ease-in-out infinite alternate; }
 }
 @keyframes bot-float {
@@ -245,8 +248,8 @@ nav.scrolled {
   48% { transform: scaleY(.08); }
 }
 @keyframes bot-wave {
-  0%, 12%, 24%, 100% { transform: rotate(52deg); }
-  6%, 18% { transform: rotate(98deg); }
+  from { transform: rotate(4deg); }
+  to { transform: rotate(47deg); }
 }
 @keyframes bot-thrust {
   to { transform: scaleY(.55); opacity: .5; }
@@ -423,7 +426,7 @@ nav.scrolled {
 .avatar-chip svg { flex-shrink: 0; color: var(--accent); }
 .chip-1 { top: 20px; right: -30px; animation-delay: 0s; }
 .chip-2 { bottom: 50px; left: -40px; animation-delay: 1.5s; }
-.chip-3 { bottom: -10px; right: 0px; animation-delay: .8s; }
+.chip-3 { bottom: -32px; right: 45%; animation-delay: .8s; }
 @keyframes chip-float {
   0%, 100% { transform: translateY(0); }
   50%       { transform: translateY(-8px); }
@@ -803,17 +806,19 @@ footer p { font-family: var(--font-m); font-size: .68rem; color: var(--muted); }
 
 @media (max-width: 900px) {
   .hero {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem .5rem;
     padding: 7rem 1.5rem 4rem;
     text-align: center;
   }
+  .hero-left { grid-column: 1 / -1; }
   .hero-right { display: none; }
   .hero-bot {
-    grid-column: 1 / 2; top: auto; bottom: -16px;
-    width: clamp(62px, 17vw, 76px);
+    position: relative; top: auto; right: auto;
+    width: min(100%, 208px);
   }
-  .bot-cyan { right: auto; left: max(0px, 50% - 160px); }
-  .bot-pink { right: max(0px, 50% - 160px); }
+  .bot-cyan { justify-self: end; }
+  .bot-pink { justify-self: start; }
   .hero-greeting::before { display: none; }
   .hero-stats { justify-content: center; }
   .hero-socials { justify-content: center; }
