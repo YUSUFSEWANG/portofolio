@@ -352,6 +352,44 @@ meter::-moz-meter-bar { background: var(--ink); }
 .project a::after { content: ""; position: absolute; inset: 0; }
 .project:hover a svg { transform: scale(1.15); }
 
+/* Certificates */
+.certificates { background: var(--pink); border-top: var(--line); }
+.certificates .section {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  gap: 2.5rem 6%;
+}
+.certificates h2 span { color: var(--lime); }
+.certificates details {
+  background: var(--paper);
+  border: var(--line);
+  border-radius: 14px;
+  box-shadow: 5px 5px 0 var(--ink);
+}
+.certificates details + details { margin-top: 1.25rem; }
+.certificates summary, .certificates a {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem clamp(1rem, 2vw, 1.5rem);
+  font-weight: 700;
+}
+.certificates summary {
+  cursor: pointer;
+  font-size: 1.6rem;
+  line-height: 1.2;
+  border-radius: 12px;
+}
+.certificates summary::-webkit-details-marker { display: none; }
+.certificates summary span, .certificates a::after { font: 700 .8rem var(--mono); white-space: nowrap; }
+.certificates summary::after { content: "+"; margin-left: auto; }
+.certificates details[open] summary::after { content: "\2212"; }
+.certificates a { border-top: var(--line); justify-content: space-between; }
+.certificates a::after { content: "PDF \2197"; }
+.certificates a:last-child { border-radius: 0 0 12px 12px; }
+.certificates summary:hover, .certificates a:hover { background: var(--lime); }
+.certificates :focus-visible { outline: 3px solid #6543e5; outline-offset: -5px; }
+
 /* Contact */
 .contact { text-align: center; background: var(--lime); border-block: var(--line); }
 .contact h2 { font-size: min(16vw, 12rem); margin: .18em 0 .15em; }
@@ -409,7 +447,7 @@ footer svg { rotate: -45deg; }
   .button:not(.nav-cta) { font-size: .95rem; gap: .7rem; padding: .65rem 1rem; min-height: 46px; }
   .social-icon { min-height: 46px; width: 46px; }
   .social-icon svg { width: 21px; height: 21px; }
-  .about, .skills-grid { grid-template-columns: 1fr; }
+  .about, .skills-grid, .certificates .section { grid-template-columns: 1fr; }
   .about { gap: 3.5rem; }
   .polaroid { width: min(82%, 320px); }
   .about > div { grid-row: 1; }
@@ -440,6 +478,7 @@ footer svg { rotate: -45deg; }
 
 @media (max-width: 380px) {
   nav { gap: .35rem; }
+  .nav-links { font-size: .88rem; }
   .wordmark { font-size: 1.2rem; gap: .25rem; }
   .nav-cta { padding-inline: .65rem; gap: .35rem; font-size: .8rem; }
   .contact .actions { flex-direction: column; }
