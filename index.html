@@ -3,365 +3,265 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Portofolio Web & UI Developer — Yusuf Sewang" />
-  <title>Yusuf Sewang — Web Developer</title>
+  <meta name="theme-color" content="#f8f5e9" />
+  <meta name="description" content="Portofolio Yusuf Sewang, web developer dan UI designer dari Makassar. Kenalan, lihat karya, atau ajak kolaborasi." />
+  <title>Yusuf Sewang — Web Developer & UI Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" />
   <link rel="stylesheet" href="css/style.css" />
+  <script src="js/main.js" defer></script>
 </head>
 <body>
-
-<!-- ── CURSOR ── -->
-<div class="cursor-dot"></div>
-<div class="cursor-ring"></div>
-
-<!-- ── PRELOADER ── -->
-<div id="preloader">
-  <div class="pre-logo">YS.DEV</div>
-  <div class="pre-bar-wrap"><div class="pre-bar"></div></div>
-</div>
-
-<!-- ── LIGHTBOX ── -->
-<div id="lightbox">
-  <span class="lb-close">&#x2715;</span>
-  <img id="lbImg" src="" alt="foto besar" />
-</div>
-
-<!-- ── NAVBAR (pill style) ── -->
-<nav>
-  <div class="nav-logo">YUSUF.DEV</div>
-  <ul class="nav-links">
-    <li><a href="#home">Home</a></li>
-    <li><a href="#about">About</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#projects">Portfolio</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-</nav>
-
-<!-- ══════════ HERO ══════════ -->
-<section class="hero" id="home">
-
-  <!-- Floating robots -->
-  <svg class="hero-bot bot-cyan" viewBox="8 0 144 128" aria-hidden="true">
+  <svg class="symbols" aria-hidden="true" width="0" height="0">
     <defs>
-      <linearGradient id="bot-shell" x2=".4" y2="1">
-        <stop stop-color="#fff"/>
-        <stop offset=".55" stop-color="#e5ebff"/>
-        <stop offset="1" stop-color="#9986dc"/>
-      </linearGradient>
-      <linearGradient id="bot-glass" x2=".3" y2="1">
-        <stop stop-color="#364376"/>
-        <stop offset=".6" stop-color="#0b1028"/>
-        <stop offset="1" stop-color="#1e1946"/>
-      </linearGradient>
-      <g id="bot-hand" fill="url(#bot-shell)">
-        <rect x="99" y="66" width="14" height="25" rx="7"/>
-        <circle cx="106" cy="85" r="7" fill="url(#bot-glass)"/>
-        <circle cx="106" cy="85" r="4" fill="currentColor"/>
-        <rect x="100" y="63" width="12" height="7" rx="3" fill="#7563ba"/>
-        <path d="M96 56l-6-7a3.5 3.5 0 0 1 5-5l4 4-3-10a3.5 3.5 0 0 1 6-2l2 8V33a3 3 0 0 1 6 0v11l3-8a3.5 3.5 0 0 1 6 2l-3 12v6a10 10 0 0 1-20 0Z" stroke="#9485cd" stroke-width="1.2"/>
-        <circle cx="106" cy="55" r="5" fill="url(#bot-glass)"/>
-        <circle cx="106" cy="55" r="3" fill="currentColor"/>
+      <path id="asterisk" d="M0-24V24M-24 0H24M-17-17L17 17M-17 17L17-17" stroke="currentColor" stroke-width="9"/>
+      <path id="arrow" d="M4 20 20 4M5 4h15v15" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/>
+      <path id="spark" d="M0-30Q3-3 24 0Q3 3 0 30Q-3 3-24 0Q-3-3 0-30Z"/>
+      <g id="smiley" stroke="#151510" stroke-width="3.5">
+        <circle cx="50" cy="50" r="46" fill="#ff98c8"/>
+        <g fill="#151510" stroke="none">
+          <ellipse cx="36" cy="38" rx="5" ry="12"/>
+          <ellipse cx="64" cy="38" rx="5" ry="12"/>
+        </g>
+        <path d="M22 56C30 85 70 85 78 56M17 59l10-5m46 0 10 5" fill="none" stroke-linecap="round"/>
       </g>
-      <path id="bot-jet" d="M53 110v6m7-6v14m7-14v6" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
     </defs>
-    <g id="bot-frame" fill="url(#bot-shell)">
-      <path d="M60 10v12" stroke="#b8adf1" stroke-width="4"/>
-      <circle cx="60" cy="8" r="6" fill="currentColor"/>
-      <circle cx="58" cy="6" r="2" fill="white"/>
-      <rect x="15" y="35" width="90" height="23" rx="9" fill="#7563ba"/>
-      <path d="M17 43v7m86-7v7" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
-      <ellipse cx="28" cy="87" rx="8" ry="15" transform="rotate(30 28 87)"/>
-      <rect x="74" y="76" width="36" height="15" rx="7.5" transform="rotate(4 74 76)"/>
-      <path d="M38 81Q36 67 60 67T82 81L78 96Q76 106 60 106T42 96Z"/>
-      <rect x="47" y="80" width="26" height="17" rx="8" fill="url(#bot-glass)"/>
-      <rect x="21" y="18" width="78" height="55" rx="24"/>
-      <rect x="27" y="26" width="66" height="40" rx="18" fill="url(#bot-glass)" stroke="#b5b1ed" stroke-width="2"/>
-      <path d="M34 40Q37 31 49 31" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="3" stroke-linecap="round"/>
-      <path d="M56 55q4 5 8 0" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" fill="none"/>
-    </g>
-    <use class="bot-wave" href="#bot-hand"/>
-    <path class="bot-eyes" d="M46 41v9m28-9v9" stroke="currentColor" stroke-width="7" stroke-linecap="round"/>
-    <path d="M57 85l-4 3.5 4 3.5m6-7 4 3.5-4 3.5" stroke="currentColor" stroke-width="2.5" fill="none"/>
-    <use class="bot-thrust" href="#bot-jet"/>
   </svg>
 
-  <svg class="hero-bot bot-pink" viewBox="8 0 144 128" aria-hidden="true">
-    <use href="#bot-frame"/>
-    <use class="bot-wave" href="#bot-hand"/>
-    <path class="bot-eyes" d="M40 48q6-12 12 0m16 0q6-12 12 0" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" fill="none"/>
-    <path d="M60 94l-6-6a3.6 3.6 0 0 1 6-4 3.6 3.6 0 0 1 6 4Z" fill="currentColor"/>
-    <use class="bot-thrust" href="#bot-jet"/>
-  </svg>
-
-  <!-- LEFT -->
-  <div class="hero-left">
-    <!-- Available badge -->
-    <div class="avail-badge">
-      <span class="avail-dot"></span>
-      Available for Projects
-    </div>
-
-    <p class="hero-greeting">Hello, It's Me</p>
-
-    <h1 class="hero-name">YUSUF<br>SEWANG</h1>
-
-    <p class="hero-subtitle">
-      <span id="typed-wrapper"><span id="typed">Web Developer</span></span>
-    </p>
-
-    <p class="hero-bio">
-      Mahasiswa Informatika di Universitas Muhammadiyah Makassar yang passionate tentang
-      teknologi dan pengembangan web. Membangun produk digital yang indah dan fungsional.
-    </p>
-
-
-    <div class="hero-socials">
-      <!-- GitHub -->
-      <a href="https://github.com/YUSUFSEWANG" class="social-icon" title="GitHub" target="_blank" rel="noreferrer">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-          <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
-        </svg>
+  <header class="site-header">
+    <nav class="wrap" aria-label="Navigasi utama">
+      <a class="wordmark" href="#home" aria-label="Yusuf Sewang, beranda">
+        <svg viewBox="-26 -26 52 52" aria-hidden="true"><use href="#asterisk"/></svg>yusuf.dev
       </a>
-      <!-- whatsapp -->
-      <a href="https://wa.me/6282148170521" class="social-icon" title="WhatsApp" target="_blank" rel="noreferrer">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-          <path d="M12.032 0C5.384 0 0 5.384 0 12.032c0 2.115.548 4.19 1.588 6.008L0 24l6.003-1.575A11.98 11.98 0 0 0 12.032 24c6.648 0 12.032-5.384 12.032-12.032 0-6.648-5.384-12.032-12.032-12.032zm0 2.208c5.432 0 9.824 4.392 9.824 9.824 0 5.432-4.392 9.824-9.824 9.824a9.76 9.76 0 0 1-4.967-1.36l-.354-.211-3.567.936.953-3.478-.23-.367a9.778 9.778 0 0 1-1.467-5.228c0-5.432 4.392-9.824 9.824-9.824zm-2.738 5.38c-.3-.008-.61-.01-.91 0-.34 0-.89.113-1.358.58-.466.466-1.78 1.74-1.78 4.246 0 2.507 1.825 4.93 2.08 5.27.255.34 3.55 5.47 8.77 3.68 1.46-.5 2.34-1.82 2.56-2.14.22-.32.44-.86.29-1.36-.15-.5-.88-.85-1.22-.95-.34-.1-.59-.15-.83.25-.24.4-.94 1.17-1.16 1.41-.22.24-.44.27-.82.09-.38-.18-1.6-.59-3.05-1.88-1.13-1-1.9-2.24-2.12-2.62-.22-.38-.02-.59.17-.78.16-.16.37-.44.55-.66.18-.22.24-.38.36-.63.12-.25.06-.48-.03-.66-.09-.18-.83-2-1.14-2.74-.3-.7-.6-.6-.83-.62h-.71c-.24 0-.62.09-.95.42-.33.33-1.27 1.24-1.27 3.02 0 1.78 1.3 3.5 1.48 3.74.18.24 2.56 3.91 6.2 5.48 3.64 1.57 3.64 1.05 4.3.98.66-.07 2.13-.87 2.43-1.71.3-.84.3-1.56.21-1.71-.09-.15-.33-.24-.69-.42-.36-.18-2.13-1.05-2.46-1.17-.33-.12-.57-.18-.81.18-.24.36-1.06 1.35-1.3 1.62-.24.27-.48.3-.84.12-.36-.18-1.52-.56-2.9-1.79-1.07-.96-1.8-2.13-2-2.49-.2-.36-.02-.56.15-.74.15-.16.34-.44.51-.66.17-.22.23-.38.34-.63.11-.25.06-.48-.03-.66-.09-.18-.83-2-1.14-2.74-.3-.7-.6-.6-.83-.62h-.71z"/>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menu navigasi" hidden>
+        <span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" aria-current="location">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Work</a></li>
+      </ul>
+      <a class="button dark nav-cta" href="#contact">Let's talk <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero wrap" aria-labelledby="hero-name">
+      <div class="hero-copy">
+        <p class="eyebrow availability">Available for projects</p>
+        <h1 id="hero-name">
+          Yusuf<svg class="smiley" viewBox="0 0 100 100" aria-hidden="true"><use href="#smiley"/></svg><br>
+          <span>Sewang</span>
+        </h1>
+        <p class="hero-bio"><strong>Web developer &amp; UI designer</strong> dari Makassar. Bikin web yang cakep dan easy to use.</p>
+        <div class="actions">
+          <a href="#projects" class="button primary">Lihat karya <svg class="down" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a href="https://github.com/YUSUFSEWANG" class="social-icon" aria-label="GitHub" target="_blank" rel="noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+            </svg>
+          </a>
+          <a href="https://wa.me/6282148170521" class="social-icon" aria-label="WhatsApp" target="_blank" rel="noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2a10 10 0 1 1-5 18.66L2 22l1.34-5A10 10 0 0 1 12 2Z" fill="none" stroke="currentColor" stroke-width="2"/>
+              <path d="M7.2 6.8c.5-.5 1.8-.6 2.1 0l1.2 2.8c.2.5-.3 1-1 1.8.8 1.6 1.9 2.6 3.7 3.3l1.4-1.6c.3-.3.6-.2.9-.1l2.5 1.2c.4.2.4.8.2 1.5-.5 1.6-2.3 2.4-4.1 1.9-3.7-1-7.8-5-7.9-8.3 0-1 .4-1.8 1-2.5Z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <svg class="portrait" viewBox="0 0 600 600" role="img" aria-label="Potret Yusuf Sewang">
+          <defs>
+            <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse">
+              <circle cx="4" cy="4" r="2.2" fill="currentColor"/>
+            </pattern>
+            <!-- The cutout follows the original 933 x 1649 portrait. -->
+            <path id="silhouette" d="M146 1261Q139 1112 164 992Q177 945 211 919L235 903 325 879 333 873Q388 868 416 856L424 826 425 748Q394 747 399 690Q405 651 424 669L427 622Q437 553 472 536L499 520 510 509 552 501 568 492 588 498 602 497 635 510 656 526Q682 539 696 569Q734 642 673 739Q688 743 662 785Q647 821 630 810L584 850 574 884 630 905Q718 949 742 977Q771 1044 749 1167L743 1225 658 1239 635 1233 602 1245 487 1244 444 1257 357 1251 275 1263 240 1256Z"/>
+            <clipPath id="photo-cut"><use href="#silhouette"/></clipPath>
+          </defs>
+          <circle cx="319" cy="311" r="256" fill="url(#dots)"/>
+          <path class="burst" d="M255 11 326 108 409 32 424 143 550 117 502 223 592 255 506 317 585 399 464 404 494 534 382 476 336 589 272 490 167 570 172 449 41 477 102 367 5 316 107 253 48 159 174 179 156 60 253 121Z"/>
+          <g transform="translate(34 -209) scale(.57)">
+            <use href="#silhouette" stroke="currentColor" stroke-width="35" stroke-linejoin="round"/>
+            <use href="#silhouette" stroke="white" stroke-width="25" stroke-linejoin="round"/>
+            <image href="images/foto1.png" width="933" height="1649" clip-path="url(#photo-cut)"/>
+          </g>
+          <g fill="currentColor">
+            <use href="#spark" transform="translate(108 112) rotate(12) scale(1.25)"/>
+            <use href="#spark" transform="translate(75 74) scale(.62)"/>
+            <use href="#spark" transform="translate(525 472) rotate(-10) scale(1.4)"/>
+            <use href="#spark" transform="translate(563 438) scale(.72)"/>
+          </g>
+          <path d="M223 183l-29-19m39 2-13-31m-3 67-26-4" stroke="currentColor" stroke-width="7" stroke-linecap="round"/>
         </svg>
-      </a>
-    </div>
-  </div>
 
-  <!-- RIGHT — AVATAR -->
-  <div class="hero-right">
-    <div class="avatar-wrapper">
-      <!-- Spinning gradient ring -->
-      <div class="avatar-ring-outer"></div>
-      <div class="avatar-ring-mask"></div>
-      <!-- Glow -->
-      <div class="avatar-glow"></div>
-      <!-- Photo -->
-      <div class="avatar-container">
-        <img src="images/foto2.jpeg" alt="Yusuf Sewang" class="avatar-img" />
+        <svg class="hero-bot bot-code" viewBox="8 0 144 128" aria-hidden="true">
+          <defs>
+            <linearGradient id="bot-shell" x2=".3" y2="1">
+              <stop stop-color="#fff"/>
+              <stop offset=".65" stop-color="#fffdf5"/>
+              <stop offset="1" stop-color="#c3b9ea"/>
+            </linearGradient>
+            <g id="bot-hand" fill="url(#bot-shell)" stroke="#151510" stroke-width="2.5">
+              <rect x="99" y="66" width="14" height="25" rx="7"/>
+              <circle cx="106" cy="85" r="7" fill="currentColor"/>
+              <rect x="100" y="63" width="12" height="7" rx="3" fill="#151510"/>
+              <path d="M96 56l-6-7a3.5 3.5 0 0 1 5-5l4 4-3-10a3.5 3.5 0 0 1 6-2l2 8V33a3 3 0 0 1 6 0v11l3-8a3.5 3.5 0 0 1 6 2l-3 12v6a10 10 0 0 1-20 0Z" stroke-linejoin="round"/>
+              <circle cx="106" cy="55" r="4.5" fill="currentColor"/>
+            </g>
+            <path id="bot-jet" d="M53 112v5m7-5v12m7-12v5" stroke="#151510" stroke-width="3.5" stroke-linecap="round"/>
+            <g id="bot-frame" fill="url(#bot-shell)" stroke="#151510" stroke-width="2.6">
+              <path d="M60 10v12"/>
+              <circle cx="60" cy="8" r="6" fill="currentColor"/>
+              <rect x="15" y="35" width="90" height="23" rx="9" fill="currentColor"/>
+              <ellipse cx="28" cy="87" rx="8" ry="15" transform="rotate(30 28 87)"/>
+              <rect x="74" y="76" width="36" height="15" rx="7.5" transform="rotate(4 74 76)"/>
+              <path d="M38 81Q36 67 60 67T82 81L78 96Q76 106 60 106T42 96Z"/>
+              <rect x="47" y="80" width="26" height="17" rx="8" fill="#151510"/>
+              <rect x="21" y="18" width="78" height="55" rx="24"/>
+              <rect x="28" y="26" width="64" height="39" rx="18" fill="#151510"/>
+              <path d="M56 55q4 5 8 0" stroke="currentColor" stroke-linecap="round" fill="none"/>
+            </g>
+          </defs>
+          <use href="#bot-frame"/>
+          <use class="bot-wave" href="#bot-hand"/>
+          <path class="bot-eyes" d="M46 41v9m28-9v9" stroke="currentColor" stroke-width="7" stroke-linecap="round"/>
+          <path d="M57 85l-4 3.5 4 3.5m6-7 4 3.5-4 3.5" stroke="currentColor" stroke-width="2.5" fill="none"/>
+          <use class="bot-thrust" href="#bot-jet"/>
+        </svg>
+        <svg class="hero-bot bot-heart" viewBox="8 0 144 128" aria-hidden="true">
+          <use href="#bot-frame"/>
+          <use class="bot-wave" href="#bot-hand"/>
+          <path class="bot-eyes" d="M40 48q6-12 12 0m16 0q6-12 12 0" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+          <path d="M60 94l-6-6a3.6 3.6 0 0 1 6-4 3.6 3.6 0 0 1 6 4Z" fill="currentColor"/>
+          <use class="bot-thrust" href="#bot-jet"/>
+        </svg>
+        <div class="role-sticker" aria-hidden="true"><span>&lt;/&gt;</span> <span id="typed">Web Developer</span></div>
       </div>
+    </section>
 
-      <!-- Floating chips -->
-      <div class="avatar-chip chip-1">
-        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-        React & Next.js
-      </div>
-      <div class="avatar-chip chip-2">
-        <span class="chip-dot"></span>
-        Open to Work
-      </div>
-      <div class="avatar-chip chip-3">
-        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-        UI Design
-      </div>
-    </div>
-
-  </div>
-
-</section>
-
-<!-- ══════════ ABOUT ══════════ -->
-<section class="about" id="about">
-  <div class="s-wrap">
-    <div class="about-grid">
-      <!-- LEFT -->
-      <div class="about-left">
-        <h2 class="about-title fi">About<br></h2>
-        <p class="about-text fi fi-d1">
-          Saya adalah seorang mahasiswa Informatika di Universitas Muhammadiyah Makassar
-          yang passion tentang teknologi dan pengembangan web. Dengan dedikasi dan ketekunan,
-          saya terus belajar dan mengembangkan skills di bidang programming dan design.
-        </p>
-        <p class="about-text fi fi-d2">
-          Saya percaya bahwa teknologi dapat mengubah dunia menjadi lebih baik.
-          Oleh karena itu, saya berkomitmen untuk menciptakan solusi yang inovatif
-          dan bermanfaat bagi masyarakat.
-        </p>
-
-        <div class="about-list fi fi-d2">
-          <div class="list-item">
-            <span class="list-icon">✓</span>
-            <span>Frontend Development</span>
-          </div>
-          <div class="list-item">
-            <span class="list-icon">✓</span>
-            <span>Backend Development</span>
-          </div>
-          <div class="list-item">
-            <span class="list-icon">✓</span>
-            <span>UI / Web Design</span>
-          </div>
-          <div class="list-item">
-            <span class="list-icon">✓</span>
-            <span>Problem Solving</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- RIGHT -->
-      <div class="about-right">
-        <div class="about-card fi fi-d1">
-          <div class="card-icon">🎓</div>
-          <div class="card-info">
-            <div class="card-title">Pendidikan</div>
-            <div class="card-text">Mahasiswa Informatika<br>Universitas Muhammadiyah Makassar</div>
-          </div>
-        </div>
-        <div class="about-card fi fi-d2">
-          <div class="card-icon">💻</div>
-          <div class="card-info">
-            <div class="card-title">Expertise</div>
-            <div class="card-text">Web & Mobile Development<br>Design & UI</div>
-          </div>
-        </div>
-        <div class="about-card fi fi-d3">
-          <div class="card-icon">🚀</div>
-          <div class="card-info">
-            <div class="card-title">Mission</div>
-            <div class="card-text">Menciptakan solusi digital<br>yang bermakna dan inovatif</div>
-          </div>
-        </div>
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Web development</span><span>UI design</span><span>Creative coding</span><span>React &amp; Next.js</span><span>Made in Makassar</span>
       </div>
     </div>
-  </div>
-</section>
 
-<!-- ══════════ SKILLS ══════════ -->
-<div class="skills-bg" id="skills">
-  <div class="s-wrap">
-    <div class="s-label fi">Keahlian</div>
-    <div class="s-title fi fi-d1">Stack yang saya kuasai</div>
+    <section id="about" class="wrap section about" aria-labelledby="about-title">
+      <figure class="polaroid">
+        <img src="images/foto2.jpeg" width="717" height="750" loading="lazy" alt="Yusuf di pantai saat senja" />
+        <figcaption>Makassar, ID <span>05° S / 119° E</span></figcaption>
+      </figure>
+      <div>
+        <p class="eyebrow">01 / About me</p>
+        <h2 id="about-title">Kenalan dulu<span>.</span></h2>
+        <p>Hey, aku <strong>Yusuf Sewang</strong>, mahasiswa Informatika di Universitas Muhammadiyah Makassar. Biasanya kamu bisa nemuin aku lagi mindahin ide dari Figma ke browser.</p>
+        <p>Bagian paling seru? Waktu desain yang tadinya diam akhirnya bisa diklik, di-scroll, dan dipakai orang. Makanya aku suka ngulik dari tampilan sampai cara kerja di balik layarnya.</p>
+        <ul class="tags">
+          <li>Frontend</li><li>Backend</li><li>Web &amp; mobile</li><li>UI design</li><li>Problem solving</li>
+        </ul>
+      </div>
+    </section>
 
-    <div class="skills-grid fi fi-d2 skills-trigger">
-      <div class="skill-item">
-        <div class="sk-ico">⚛️</div>
-        <div class="sk-name">React / Next.js</div>
-        <div class="sk-lvl">Expert</div>
-        <div class="sk-bar"><div class="sk-fill" data-w="95"></div></div>
+    <section id="skills" class="skills" aria-labelledby="skills-title">
+      <div class="wrap section">
+        <p class="eyebrow">02 / Skills</p>
+        <h2 id="skills-title">My toolkit<span>.</span></h2>
+        <ul class="skills-grid">
+          <li>React / Next.js <span>Expert</span><meter min="0" max="100" value="95" aria-label="React / Next.js"></meter></li>
+          <li>Figma / UI <span>Advanced</span><meter min="0" max="100" value="85" aria-label="Figma / UI"></meter></li>
+          <li>JavaScript / TS <span>Expert</span><meter min="0" max="100" value="92" aria-label="JavaScript / TS"></meter></li>
+          <li>Node.js / API <span>Intermediate</span><meter min="0" max="100" value="78" aria-label="Node.js / API"></meter></li>
+          <li>Tailwind / CSS <span>Expert</span><meter min="0" max="100" value="97" aria-label="Tailwind / CSS"></meter></li>
+          <li>Python / Django <span>Intermediate</span><meter min="0" max="100" value="74" aria-label="Python / Django"></meter></li>
+        </ul>
       </div>
-      <div class="skill-item">
-        <div class="sk-ico">🎨</div>
-        <div class="sk-name">Figma / UI</div>
-        <div class="sk-lvl">Advanced</div>
-        <div class="sk-bar"><div class="sk-fill" data-w="85"></div></div>
-      </div>
-      <div class="skill-item">
-        <div class="sk-ico">💛</div>
-        <div class="sk-name">JavaScript / TS</div>
-        <div class="sk-lvl">Expert</div>
-        <div class="sk-bar"><div class="sk-fill" data-w="92"></div></div>
-      </div>
-      <div class="skill-item">
-        <div class="sk-ico">🟢</div>
-        <div class="sk-name">Node.js / API</div>
-        <div class="sk-lvl">Intermediate</div>
-        <div class="sk-bar"><div class="sk-fill" data-w="78"></div></div>
-      </div>
-      <div class="skill-item">
-        <div class="sk-ico">🧩</div>
-        <div class="sk-name">Tailwind / CSS</div>
-        <div class="sk-lvl">Expert</div>
-        <div class="sk-bar"><div class="sk-fill" data-w="97"></div></div>
-      </div>
-      <div class="skill-item">
-        <div class="sk-ico">🐍</div>
-        <div class="sk-name">Python / Django</div>
-        <div class="sk-lvl">Intermediate</div>
-        <div class="sk-bar"><div class="sk-fill" data-w="74"></div></div>
-      </div>
-    </div>
-  </div>
-</div>
+    </section>
 
-<!-- ══════════ PROJECTS ══════════ -->
-<section id="projects">
-  <div class="s-wrap">
-    <div class="s-label fi">Portfolio</div>
-    <div class="s-title fi fi-d1">Proyek Pilihan</div>
-
-    <div class="proj-grid">
-
-      <div class="proj-card fi fi-d1">
-        <div class="proj-img">
-          <div class="proj-fake-bg pb-beach">🏖️</div>
-          <div class="proj-img-overlay"></div>
-        </div>
-        <div class="proj-body">
-          <div class="proj-tags">
-            <span class="ptag">Web Design</span>
-            <span class="ptag">Tourism</span>
+    <section id="projects" class="wrap section" aria-labelledby="projects-title">
+      <p class="eyebrow">03 / Selected work</p>
+      <h2 id="projects-title">Dari ide ke live<span>.</span></h2>
+      <div class="projects-grid">
+        <article class="project">
+          <svg class="cover" viewBox="0 0 360 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="360" height="220" fill="#93d7ff" stroke="none"/>
+            <circle cx="229" cy="115" r="71" fill="#ffdb56"/>
+            <path fill="#fff" d="M-8 92h63Q44 56 19 68 9 40-8 43Zm384-69q-27-13-38 14-29-7-39 20h77Z"/>
+            <path d="M175 49q15-2 19 11 6-12 19-10m-78-21q10 0 14 9 3-8 12-8" fill="none"/>
+            <path fill="#43bfa9" d="M-5 140h370v90H-5Z"/>
+            <path d="M210 154h37m-47 12h66m-49 12h23m58-19h29m-53 36h20" stroke="white"/>
+            <path fill="#ffe6a4" d="M-6 155q102 2 245 71H-6Z"/>
+            <path fill="#151510" d="M23 169Q65 70 109 79 59 97 48 173Z"/>
+            <path fill="#b3fa38" d="M95 82Q47 30 15 99 49 76 95 82 38 97 81 143 74 103 100 86 123 98 137 134 151 88 113 79 152 72 177 100 161 41 108 69 115 38 141 21 89 21 96 65 73 13 29 31 67 36 95 82Z"/>
+          </svg>
+          <div class="project-copy">
+            <p class="eyebrow">Tourism / Web design</p>
+            <h3>Pantai Mangindara</h3>
+            <p>Beach trip, minus ribetnya. Cek info pantai, intip galeri, dan pesan kunjungan di satu tempat.</p>
+            <a href="https://pantaimangindara.lovable.app/" target="_blank" rel="noreferrer" aria-label="Lihat website Pantai Mangindara">Live site <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
           </div>
-          <div class="proj-title">Pantai Mangindara</div>
-          <div class="proj-desc">Website wisata pantai dengan informasi lengkap, galeri foto, dan sistem pemesanan yang user-friendly.</div>
-          <a href="https://pantaimangindara.lovable.app/" class="proj-link" target="_blank">Lihat proyek →</a>
-        </div>
-      </div>
-
-      <div class="proj-card fi fi-d2">
-        <div class="proj-img">
-          <div class="proj-fake-bg pb-food">🍜</div>
-          <div class="proj-img-overlay"></div>
-        </div>
-        <div class="proj-body">
-          <div class="proj-tags">
-            <span class="ptag">Food & Beverage</span>
-            <span class="ptag">Business</span>
+        </article>
+        <article class="project">
+          <svg class="cover" viewBox="0 0 360 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="360" height="220" fill="#ff98c8" stroke="none"/>
+            <path d="M0 177 360 16M0 24l360 148" stroke="#fff" stroke-width="27" stroke-dasharray="4 12"/>
+            <g transform="rotate(12 180 110)">
+              <path fill="#ff6751" d="M120 102h120l-16 98h-88Z"/>
+              <path fill="#fff8d9" d="M127 106q-18-14 7-30-12-20 21-30 34-9 18-38 47 12 45 44 23 8 14 28 24 12 3 30Z"/>
+              <path d="M134 76q79-3 84-24m14 28q-10 18-80 20" fill="none"/>
+              <rect x="114" y="104" width="132" height="16" rx="8" fill="white"/>
+              <circle cx="180" cy="159" r="28" fill="#ffdb56"/>
+              <path d="M170 149v7m20-7v7m-25 7q15 20 30 0" fill="none"/>
+            </g>
+            <use href="#spark" transform="translate(67 83)" fill="white"/>
+            <use href="#spark" transform="translate(293 141) scale(.8)" fill="white"/>
+          </svg>
+          <div class="project-copy">
+            <p class="eyebrow">Food &amp; beverage / Business</p>
+            <h3>MixUe Gowa</h3>
+            <p>Dari pilih menu sampai lacak pesanan. Biar craving es krim bisa beres dalam beberapa klik.</p>
+            <a href="https://mixue-gowa.lovable.app" target="_blank" rel="noreferrer" aria-label="Lihat website MixUe Gowa">Live site <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
           </div>
-          <div class="proj-title">MixUe Gowa</div>
-          <div class="proj-desc">Platform online restoran Mixue dengan menu, order system, dan fitur delivery tracking yang responsif.</div>
-          <a href="https://mixue-gowa.lovable.app" class="proj-link" target="_blank">Lihat proyek →</a>
-        </div>
-      </div>
-
-      <div class="proj-card fi fi-d3">
-        <div class="proj-img">
-          <div class="proj-fake-bg pb-trade">💼</div>
-          <div class="proj-img-overlay"></div>
-        </div>
-        <div class="proj-body">
-          <div class="proj-tags">
-            <span class="ptag">E-Commerce</span>
-            <span class="ptag">Trading</span>
+        </article>
+        <article class="project">
+          <svg class="cover" viewBox="0 0 360 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="360" height="220" fill="#c3afff" stroke="none"/>
+            <circle cx="180" cy="110" r="138" fill="url(#dots)" stroke="none"/>
+            <path fill="#151510" d="M101 126 179 84l95 45-78 60Z" transform="translate(0 23)"/>
+            <path fill="#ffb559" d="M100 76 185 39l80 38v91l-85 37-80-38Z"/>
+            <path fill="#ffe8b3" d="m100 76 85-37 80 38-85 38Z"/>
+            <path fill="#fff" d="m129 63 22-9 82 37v33l-22 9v-32Z"/>
+            <path d="M180 115v88m-62-55v-29m-6 4 6-6 6 11m15 30v-29m-6 4 6-6 6 11" fill="none"/>
+            <path fill="#b3fa38" d="M68 22 20 98h35l-12 56 57-83H66l27-49Zm229 144-1-73-22 4 29-57 40 45-23 4v65Z"/>
+          </svg>
+          <div class="project-copy">
+            <p class="eyebrow">E-commerce / Trading</p>
+            <h3>Delta Takalar</h3>
+            <p>Marketplace untuk usaha lokal Takalar. Kelola stok dan pembayaran tanpa bolak-balik aplikasi.</p>
+            <a href="https://deltatakalar.lovable.app" target="_blank" rel="noreferrer" aria-label="Lihat website Delta Takalar">Live site <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
           </div>
-          <div class="proj-title">Delta Takalar</div>
-          <div class="proj-desc">Platform perdagangan dan marketplace untuk usaha lokal Takalar dengan inventory dan payment gateway.</div>
-          <a href="https://deltatakalar.lovable.app" class="proj-link" target="_blank">Lihat proyek →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <div class="wrap section">
+        <p class="eyebrow">04 / Contact</p>
+        <h2 id="contact-title">Let's talk! <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#smiley"/></svg></h2>
+        <p>Punya ide project atau mau collab? Ceritain aja.<br>Biasanya aku balas dalam 24 jam.</p>
+        <div class="actions">
+          <a class="button dark" href="https://wa.me/6282148170521" target="_blank" rel="noreferrer">Chat WhatsApp <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a class="button" href="https://github.com/YUSUFSEWANG" target="_blank" rel="noreferrer">GitHub <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
         </div>
       </div>
+    </section>
+  </main>
 
-    </div>
-  </div>
-</section>
-
-<!-- ══════════ CONTACT ══════════ -->
-<div class="contact-bg" id="contact">
-  <div class="contact-photo-bg" style="background-image: url('images/foto2.jpg')"></div>
-  <div class="contact-inner">
-    <div class="s-label fi" style="display:inline-block">Kontak</div>
-    <h2 class="contact-title fi fi-d1">Ada Proyek?<br>Mari Ngobrol.</h2>
-    <p class="contact-sub fi fi-d2">
-      Terbuka untuk kolaborasi, freelance, maupun pekerjaan tetap.<br>
-      Biasanya saya balas dalam 24 jam.
-    </p>
-    <div class="contact-btns fi fi-d3">
-      <a href="https://wa.me/6282148170521" class="btn-outline" target="_blank" rel="noreferrer">📱 WhatsApp</a>
-      <a href="https://github.com/YUSUFSEWANG" class="btn-outline" target="_blank" rel="noreferrer">GitHub</a>
-    </div>
-  </div>
-</div>
-
-<!-- ══════════ FOOTER ══════════ -->
-<footer>
-  <p>© 2026 · Yusuf Sewang · Web Developer</p>
-  <div class="foot-links">
-    <a href="https://github.com/YUSUFSEWANG" target="_blank" rel="noreferrer">GitHub</a>
-    <a href="https://wa.me/6282148170521" target="_blank" rel="noreferrer">WhatsApp</a>
-  </div>
-</footer>
-
-<script src="js/main.js"></script>
+  <footer class="wrap">
+    <span>© 2026 Yusuf Sewang</span>
+    <a href="#home">Back to top <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
+  </footer>
 </body>
 </html>
