@@ -168,6 +168,7 @@ nav.scrolled {
   min-height: 100vh;
   display: grid;
   grid-template-columns: 1.1fr 1fr;
+  align-content: center;
   align-items: center;
   gap: 2rem;
   padding: 7rem 5vw 5rem;
@@ -203,6 +204,53 @@ nav.scrolled {
 }
 
 .hero-left { position: relative; z-index: 2; }
+
+/* Floating robots */
+.hero-bot {
+  position: absolute; z-index: 3;
+  grid-area: 1 / 1 / 2 / 2;
+  pointer-events: none; overflow: visible;
+  filter: drop-shadow(0 6px 16px rgba(124,58,237,.35));
+}
+.bot-cyan {
+  top: 6%; right: 4%;
+  width: clamp(108px, 11vw, 148px);
+  color: var(--accent2);
+}
+.bot-pink {
+  grid-column: 2 / 3; top: calc(50% + 196px); right: 1%;
+  width: clamp(76px, 7vw, 96px);
+  color: var(--accent3); scale: -1 1;
+  --bot-delay: -2.1s;
+}
+.bot-eyes, .bot-thrust { filter: drop-shadow(0 0 4px currentColor); }
+.bot-eyes {
+  transform-origin: 60px 46px;
+  animation: bot-blink 3.8s var(--bot-delay, 0s) infinite;
+}
+.bot-wave { transform-origin: 89px 83px; transform: rotate(52deg); }
+.bot-thrust { transform-origin: 60px 110px; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-bot { animation: bot-float 4.6s ease-in-out var(--bot-delay, 0s) infinite; }
+  .bot-wave { animation: bot-wave 5s ease-in-out var(--bot-delay, 0s) infinite; }
+  .bot-thrust { animation: bot-thrust .45s ease-in-out infinite alternate; }
+}
+@keyframes bot-float {
+  0%, 100% { transform: translate(-5%, 4%) rotate(-7deg); }
+  50% { transform: translate(6%, -12%) rotate(6deg); }
+}
+@keyframes bot-blink {
+  0%, 45%, 51%, 100% { transform: scaleY(1); }
+  48% { transform: scaleY(.08); }
+}
+@keyframes bot-wave {
+  0%, 12%, 24%, 100% { transform: rotate(52deg); }
+  6%, 18% { transform: rotate(98deg); }
+}
+@keyframes bot-thrust {
+  to { transform: scaleY(.55); opacity: .5; }
+}
 
 /* Available badge */
 .avail-badge {
@@ -760,6 +808,12 @@ footer p { font-family: var(--font-m); font-size: .68rem; color: var(--muted); }
     text-align: center;
   }
   .hero-right { display: none; }
+  .hero-bot {
+    grid-column: 1 / 2; top: auto; bottom: -16px;
+    width: clamp(62px, 17vw, 76px);
+  }
+  .bot-cyan { right: auto; left: max(0px, 50% - 160px); }
+  .bot-pink { right: max(0px, 50% - 160px); }
   .hero-greeting::before { display: none; }
   .hero-stats { justify-content: center; }
   .hero-socials { justify-content: center; }
